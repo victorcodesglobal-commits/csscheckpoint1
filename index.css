@@ -1,0 +1,86 @@
+/* Custom Styles for Wanderlust */
+
+/* General Refinements */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.section-padding {
+    padding: 80px 0;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Parallax effect for desktop */
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+/* Card Improvements */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Contact Form Styling */
+#contact .form-control {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+#contact .btn-primary {
+    padding: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Footer Styling */
+footer {
+    border-top: 1px solid #444;
+}
+
+footer .fab {
+    transition: color 0.3s ease;
+}
+
+footer .fab:hover {
+    color: #0d6efd; /* Bootstrap Primary Blue */
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+    .hero-section {
+        min-height: 50vh;
+        background-attachment: scroll; /* Better performance on mobile */
+    }
+    
+    .display-2 {
+        font-size: 2.5rem;
+    }
+
+    .section-padding {
+        padding: 50px 0;
+    }
+}
